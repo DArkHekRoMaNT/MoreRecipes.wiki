@@ -1,1 +1,2 @@
-### Crates has storage (8 slots)
+### Other features
+* Crates has storage (8 slots)
