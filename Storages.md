@@ -1,8 +1,8 @@
 ### Crate
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/crateopened.png" width="150"> | 7x Plank | 1x Wooden crate (opened) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/crateclosed.png" width="150"> | 1x Wooden crate (opened)<br>1x Plank | 1x Wooden crate (closed) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/crateopened.png" width="150"> | 7x Board | 1x Wooden crate (opened) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/crateclosed.png" width="150"> | 1x Wooden crate (opened)<br>1x Board | 1x Wooden crate (closed) |
 
 ### Mining bag
 | Recipe | Input | Output |
@@ -17,8 +17,8 @@
 ### Treasure chests
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/chestgolden.png" width="150"> | 1x Gold ingot<br>8x Plank | 1x Golden treasure chest |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/chestowl.png" width="150"> | 1x Silver ingot<br>8x Plank | 1x Owl treasure chest |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/chestgolden.png" width="150"> | 1x Gold ingot<br>8x Board | 1x Golden treasure chest |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/chestowl.png" width="150"> | 1x Silver ingot<br>8x Board | 1x Owl treasure chest |
 
 ### Vines basket
 | Recipe | Input | Output |
