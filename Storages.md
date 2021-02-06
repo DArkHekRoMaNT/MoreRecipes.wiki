@@ -4,10 +4,10 @@
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/crateopened.png" width="150"> | 7x Plank | 1x Wooden crate (opened) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/crateclosed.png" width="150"> | 1x Wooden crate (opened)<br>1x Plank | 1x Wooden crate (closed) |
 
-### Mining bug
+### Mining bag
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/miningbug.png" width="150"> | 2x Bronze plate<br>1x Linen sack | 1x Mining bug |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/miningbag.png" width="150"> | 2x Bronze plate<br>1x Linen sack | 1x Mining bag |
 
 ### Quiver
 | Recipe | Input | Output |
