@@ -46,8 +46,8 @@
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-honeydew.png" width="150"> | 1x Storage vessel<br>1x Bismuth plate | 1x Storage vessel (Honeydew) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-loam.png" width="150"> | 1x Storage vessel<br>4x Charcoal| 1x Storage vessel (Loam) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-oxblood.png" width="150"> | 1x Storage vessel<br>2x Potash<br>1x Black coal | 1x Storage vessel (Oxblood) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-rain.png" width="150"> | 1x Storage vessel<br>2x Quicklime  | 1x Storage vessel (Rain) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-rime.png" width="150"> | 1x Storage vessel<br>4x Quicklime<br>2x Charcoal | 1x Storage vessel (Rime) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-rain.png" width="150"> | 1x Storage vessel<br>8x Quicklime  | 1x Storage vessel (Rain) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-rime.png" width="150"> | 1x Storage vessel<br>6x Quicklime<br>2x Charcoal | 1x Storage vessel (Rime) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-rutile.png" width="150"> | 1x Storage vessel<br>1x Lapis lazuli<br>4x Quicklime | 1x Storage vessel (Rutile) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-seasalt.png" width="150"> | 1x Storage vessel<br>1x Silver plate<br>4x Quicklime | 1x Storage vessel (Sea salt) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-springflowers.png" width="150"> | 1x Storage vessel<br>4x Crushed olivine<br>1x Copper plate | 1x Storage vessel (Spring flowers) |
