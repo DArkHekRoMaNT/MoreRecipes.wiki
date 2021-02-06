@@ -1,4 +1,4 @@
 Recipes
-[Barrel recipes](Barrel recipes)
+[Barrel recipes](Barrel-recipes)
 Drops
 Other
