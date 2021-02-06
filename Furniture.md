@@ -39,9 +39,7 @@
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 2x Dry grass<br>2x Board | 1x Henbox (empty) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 1x Henbox (empty)<br>1x Egg | 1x Henbox (1 egg) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 1x Henbox (1 egg)<br>1x Egg | 1x Henbox (2 eggs) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 1x Henbox (2 eggs)<br>1x Egg | 1x Henbox (3 eggs) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henbox1egg.png" width="150"> | 1x Henbox (empty)<br>1x Egg | 1x Henbox (1 egg) |
 
 ### Omok
 | Recipe | Input | Output |
