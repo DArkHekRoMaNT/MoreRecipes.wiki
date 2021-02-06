@@ -1,1 +1,1 @@
-* Crates has storage (8 slots)
+### Crates has storage (8 slots)
