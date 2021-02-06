@@ -1,5 +1,4 @@
-## Features
-### [Recipes](Recipes)
-### [Barrel recipes](Barrel-recipes)
-### [Drops](Drops)
-### [Other](Other)
+## [Recipes](Recipes)
+## [Barrel recipes](Barrel-recipes)
+## [Drops](Drops)
+## [Other](Other)
