@@ -41,7 +41,7 @@
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-chthonic.png" width="150"> | 1x Storage vessel<br>1x Lead plate | 1x Storage vessel (Chthonic) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-copper.png" width="150"> | 1x Storage vessel<br>1x Copper plate | 1x Storage vessel (Copper) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-cowrie.png" width="150"> | 1x Storage vessel<br>4x Quicklime<br>4x Salt | 1x Storage vessel (Cowrie) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-earthen.png" width="150"> | 1x Storage vessel<br>2x Fire clay brick | 1x Storage vessel (Earthen) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-earthen.png" width="150"> | 1x Storage vessel<br>2x Raw fire clay brick | 1x Storage vessel (Earthen) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-harvest.png" width="150"> | 1x Storage vessel<br>2x Resin<br>1x Bismuth plate | 1x Storage vessel (Harvest) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-honeydew.png" width="150"> | 1x Storage vessel<br>1x Bismuth plate | 1x Storage vessel (Honeydew) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sv-loam.png" width="150"> | 1x Storage vessel<br>2x Charcoal| 1x Storage vessel (Loam) |
