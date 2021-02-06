@@ -1,19 +1,19 @@
 ### Aged bed, table and chair
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/agedbed.png" width="150"> | 6x Plank (Aged)<br>1x Linen<br>2x Iron ingot<br>3x Bamboo hay | 1x Aged bed |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/agedtable.png" width="150"> | 6x Plank (Aged)<br>1x Linen | 1x Aged table |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/agedchair.png" width="150"> | 4x Plank (Aged)<br>1x Linen | 1x Aged chair |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/agedbed.png" width="150"> | 6x Board (Aged)<br>1x Linen<br>2x Iron ingot<br>3x Bamboo hay | 1x Aged bed |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/agedtable.png" width="150"> | 6x Board (Aged)<br>1x Linen | 1x Aged table |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/agedchair.png" width="150"> | 4x Board (Aged)<br>1x Linen | 1x Aged chair |
 
 ### Bookshelves
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/bookshelves.png" width="150"> | 6x Plank<br>1x Leather<br>2x Cattails | 1x Bookshelves |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/bookshelves.png" width="150"> | 6x Board<br>1x Leather<br>2x Cattails | 1x Bookshelves |
 
 ### Wooden cage
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/woodencage.png" width="150"> | 6x Plank<br>2x Stick | 1x Wooden cage |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/woodencage.png" width="150"> | 6x Board<br>2x Stick | 1x Wooden cage |
 
 ### Сhandelier
 | Recipe | Input | Output |
@@ -38,7 +38,7 @@
 ### Henbox
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 2x Dry grass<br>2x Plank | 1x Henbox (empty) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 2x Dry grass<br>2x Board | 1x Henbox (empty) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 1x Henbox (empty)<br>1x Egg | 1x Henbox (1 egg) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 1x Henbox (1 egg)<br>1x Egg | 1x Henbox (2 eggs) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/henboxempty.png" width="150"> | 1x Henbox (2 eggs)<br>1x Egg | 1x Henbox (3 eggs) |
@@ -46,7 +46,7 @@
 ### Omok
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/omok.png" width="150"> | 4x Basalt/obsidian stones<br>4x Marble/chalk/granite stones<br>3x Plank | 1x Omok table top |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/omok.png" width="150"> | 4x Basalt/obsidian stones<br>4x Marble/chalk/granite stones<br>3x Board | 1x Omok table top |
 
 ### Stove
 | Recipe | Input | Output |
@@ -58,4 +58,4 @@
 ### Workbench
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/workbench.png" width="150"> | 4x Plank | 1x Workbench |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/workbench.png" width="150"> | 4x Board | 1x Workbench |
