@@ -1,41 +1,49 @@
-<details>
-  <summary>Iron door (disabled)</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/irondoor.png]]
-</details>
-<details>
-  <summary>Iron fence</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/ironfencesegment.png]] 
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/ironfencetop.png]]
-</details>
-<details>
-  <summary>Lantern lining</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/lantern.png]]
-</details>
-<details>
-  <summary>Linen variants</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/linendiamond.png]]
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/linensquare.png]]
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/linenoffset.png]]
-</details>
-<details>
-  <summary>Metal sheet</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sheetfromplate.png.png]]
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/platefromsheet.png.png]]
-</details>
-<details>
-  <summary>Ornate spears</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/speargold.png]]
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/spearsilver.png]]
-</details>
-<details>
-  <summary>Rib cage</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/ribcage.png]]
-</details>
-<details>
-  <summary>Iron torch holder</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/metaltorchholder.png]]
-</details>
-<details>
-  <summary>Wooden rails</summary>
-  [[https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/woodenrails.png]]
-</details>
+### Iron door [(disabled)](Disabled)
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/irondoor.png" width="100"> | 6x Iron bar | 1 Iron door |
+
+### Iron fence
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/ironfencesegment.png" width="100"> | 5x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/ironfencetop.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+
+### Lantern lining
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/lantern.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+
+### Linen variants
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/linendiamond.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/linensquare.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/linenoffset.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+
+### Metal sheet
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/sheetfromplate.png.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/platefromsheet.png.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+
+### Ornate spears
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/speargold.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/spearsilver.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+
+### Rib cage
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/ribcage.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+
+### Iron torch holder
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/metaltorchholder.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
+
+### Wooden rails
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/woodenrails.png" width="100"> | 1x litres of Brine<br>1x Kapock Log | 1 Aged Log |
