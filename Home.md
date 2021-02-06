@@ -1,4 +1,7 @@
-Recipes
+[Recipes](Recipes)
+
 [Barrel recipes](Barrel-recipes)
-Drops
-Other
+
+[Drops](Drops)
+
+[Other](Other)
