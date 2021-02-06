@@ -35,11 +35,11 @@
 ### Quartz plain, pillar, ornate, stairs and slab
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzplain.png" width="150"> | 4x Quartz | 1x Quartz (plain) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzplain.png" width="150"> | 4x Quartz chunk | 1x Quartz (plain) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzpillar.png" width="150"> | 3x Quartz (plain) | 3x Quartz (pillar) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzornate.png" width="150"> | 3x Quartz (plain) | 3x Quartz (ornate) |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzstairs.png" width="150"> | 3x Quartz | 1x Quartz stairs |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzslab.png" width="150"> | 2x Quartz | 1x Quartz slab |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzstairs.png" width="150"> | 3x Quartz chunk | 1x Quartz stairs |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/quartzslab.png" width="150"> | 2x Quartz chunk | 1x Quartz slab |
 
 
 ### Speleothem
