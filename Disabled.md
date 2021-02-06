@@ -1,0 +1,1 @@
+This recipe has been disabled. This usually happens due to game updates that make the recipe very imbalanced. You can still enable it by replacing `enabled: false` to `true` in the recipe file.
