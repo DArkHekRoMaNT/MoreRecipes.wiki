@@ -30,8 +30,8 @@
 ### Ornate spears
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/speargold.png" width="150"> | 1x Flint spear head<br>1x Gold ingot<br>1x Stick | 1x Ornate gold spear |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/spearsilver.png" width="150"> | 1x Flin spear head<br>1x Silver ingot<br>1x Stick | 1x Ornate silver spear |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/speargold.png" width="150"> | 1x Flint spear head<br>1x Gold ingot<br>1x Stick | 1x Ornate gold spear |
 
 ### Rib cage
 | Recipe | Input | Output |
@@ -41,7 +41,7 @@
 ### Aged torch holder
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/metaltorchholder.png" width="150"> | 2x Iron plate | 1x Aged torch holder |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/metaltorchholder.png" width="150"> | 2x Iron plate | 2x Aged torch holder |
 
 ### Wooden rails
 | Recipe | Input | Output |
