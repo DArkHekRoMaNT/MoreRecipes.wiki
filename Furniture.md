@@ -53,7 +53,32 @@
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/stovelit.png" width="150"> | 1x Stove (unlit)<br>1x Torch | 1x Stove (lit) |
 | <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/stoveunlit.png" width="150"> | 1x Stove (lit) | 1x Stove (unlit) |
 
-### Workbench
+### Planter
 | Recipe | Input | Output |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/workbench.png" width="150"> | 4x Board | 1x Workbench |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-amber.png" width="150"> | 1x Planter | 1x Planter (Amber) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-ashforest.png" width="150"> | 1x Planter | 1x Planter (Ashforest) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-copper.png" width="150"> | 1x Planter | 1x Planter (Copper) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-cthonic.png" width="150"> | 1x Planter | 1x Planter (Cthonic) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-earthern.png" width="150"> | 1x Planter | 1x Planter (Earthern) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-loam.png" width="150"> | 1x Planter | 1x Planter (Loam) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-ochre.png" width="150"> | 1x Planter | 1x Planter (Ochre) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-rime.png" width="150"> | 1x Planter | 1x Planter (Rime) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-seasalt.png" width="150"> | 1x Planter | 1x Planter (Seasalt) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-tenmoku.png" width="150"> | 1x Planter | 1x Planter (Tenmoku) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/planter-undergrowth.png" width="150"> | 1x Planter | 1x Planter (Undergrowth) |
+
+### Flower pot
+| Recipe | Input | Output |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-amber.png" width="150"> | 1x Flower pot | 1x Flower pot (Amber) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-amber.png" width="150"> | 1x Flower pot | 1x Flower pot (Amber) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-boneash.png" width="150"> | 1x Flower pot | 1x Flower pot (Boneash) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-celadon.png" width="150"> | 1x Flower pot | 1x Flower pot (Celadon) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-copper.png" width="150"> | 1x Flower pot | 1x Flower pot (Copper) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-earthern.png" width="150"> | 1x Flower pot | 1x Flower pot (Earthern) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-moss.png" width="150"> | 1x Flower pot | 1x Flower pot (Moss) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-ochre.png" width="150"> | 1x Flower pot | 1x Flower pot (Ochre) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-rutile.png" width="150"> | 1x Flower pot | 1x Flower pot (Rutile) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-seasalt.png" width="150"> | 1x Flower pot | 1x Flower pot (Seasalt) |
+| <img src="https://github.com/DArkHekRoMaNT/MoreRecipes/blob/master/wiki/img/pot-tenmoku.png" width="150"> | 1x Flower pot | 1x Flower pot (Tenmoku) |
